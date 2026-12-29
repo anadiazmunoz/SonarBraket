@@ -1,6 +1,6 @@
 # SonarBraket
 
-![SonarBraket — static analysis for Amazon Braket](docs/header.svg)
+<img width="2172" height="724" alt="sonarBraket quantum chip logo" src="https://github.com/user-attachments/assets/198d9a8b-635a-466e-8ae0-e0efe99c9040" />
 
 A SonarQube Server plugin for static analysis of Python circuits written with Amazon Braket. It reports file-level counts, structural indices and selected rule violations. The plugin never executes Python code or contacts a quantum backend.
 
