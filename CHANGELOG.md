@@ -1,15 +1,10 @@
-# Release notes
+# Changelog
 
-## 1.0.0-rc3 · private review
+## 1.0.0
 
-The parser uses ANTLR directly, with constant guards for the same pattern syntax as rc2. The former external parser base is excluded. Source notices distinguish original project contributions, inherited measurement code and third-party components. Metric and rule identifiers are unchanged.
+- Publish the standalone Amazon Braket sensor as SonarBraket in Maven and SonarQube.
+- Register 35 file metrics and 2 rules under the existing identifiers.
+- Preserve explicit SDK selection and scoped TSV evidence.
+- Document installation, rollback, profile limits and missing measurements.
 
-## 1.0.0-rc2 · unreleased
-
-The parser and measurement packages are now private to this plugin under lab.braket.internal. No other quantum plugin is required. Unused ANTLR visitor generation is disabled.
-
-First standalone candidate for SonarBraket. Includes per-file integer measures, scoped TSV evidence and two opt-in Python rules. Bundles the pinned parser and analysis sources. Filters SDK imports before measurement. Rejects unknown SDK profiles.
-
-The scanner defaults to 1.125.0. Select 1.25.2 explicitly for older source. The historical Java convenience overload still uses 1.25.2 and is not the scanner entry point. Explicit measure calls require 1.125.0.
-
-The sensor uses the existing scientific identifiers and algorithms. Review the [catalog](CATALOG.md) before interpreting missing values. The supported subset excludes mixed-SDK files and arbitrary dynamic programs. Validate on a staging server before upgrading. No migration of external evaluation reports is included.
+[Previous public release](https://github.com/anadiazmunoz/SonarBraket/releases/tag/v1.0.0-rc3)

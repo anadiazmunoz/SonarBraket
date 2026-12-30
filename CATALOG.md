@@ -25,7 +25,7 @@ All registered metrics are integer values. Availability depends on trace complet
 | `sbk_opt_q` | OPT_Q | Evaluable logical operations in the duplication analysis. |
 | `sbk_ncpa` | NCPA | Maximal candidate pattern classes with parameter variation. |
 | `sbk_ncpr` | NCPR | Candidate classes with distinct configurations at a common sequence of source sites. |
-| `sbk_ncpd` | NCPD | Classes demonstrating multiple configurations of one implementation. This subset uses the same witness as NCPR. |
+| `sbk_ncpd` | NCPD | Classes demonstrating multiple configurations of one implementation. This profile uses the same witness as NCPR. |
 | `sbk_o` | O | Local operation count per scope instance. |
 | `sbk_d` | D | Local dependency depth in layers per scope instance. |
 | `sbk_nufq` | NUFQ | Participating functional units in the recovered interaction graph. |

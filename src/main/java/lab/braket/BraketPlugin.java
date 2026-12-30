@@ -21,11 +21,11 @@ public final class BraketPlugin implements Plugin {
     static {
         Stream.of(Subset.KEYS,Trace.EXTRA,Profile.KEYS).flatMap(List::stream).forEach(name->
             KEYS.put(name,new Metric.Builder("sbk_"+name.toLowerCase(Locale.ROOT),"Braket "+name,
-                Metric.ValueType.INT).setDomain("Braket static subset").setQualitative(false).create()));
+                Metric.ValueType.INT).setDomain("SonarBraket").setQualitative(false).create()));
     }
     public static final class Rules implements RulesDefinition {
         public void define(Context context) {
-            var repo=context.createRepository("braketsubset","py").setName("Braket subset");
+            var repo=context.createRepository("braketsubset","py").setName("SonarBraket");
             repo.createRule("QCR09").setName("Repeated unitary window")
                 .setHtmlDescription("<p>Three operations have a disjoint normalized witness.</p>");
             repo.createRule("QCR05").setName("Discarded circuit composition")
@@ -44,7 +44,7 @@ public final class BraketPlugin implements Plugin {
     }
     public static final class SensorImpl implements Sensor {
         public void describe(SensorDescriptor descriptor) {
-            descriptor.name("Braket unitary subset").onlyOnLanguage("py");
+            descriptor.name("SonarBraket").onlyOnLanguage("py");
         }
         public void execute(SensorContext context) {
             var fs=context.fileSystem();

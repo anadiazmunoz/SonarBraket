@@ -2,12 +2,13 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>lab.braket</groupId>
   <artifactId>sonar-braket</artifactId>
-  <version>1.0.0-rc3</version>
+  <version>1.0.0</version>
   <licenses><license><name>EUPL-1.2</name></license></licenses>
   <developers><developer><id>anadiazmunoz</id><name>Ana Díaz-Muñoz</name><roles><role>Author of original project contributions</role><role>Maintainer</role></roles></developer></developers>
   <packaging>sonar-plugin</packaging>
-  <name>Braket static subset</name>
-  <description>Experimental straight-line measurements for Braket 1.125.0 Python programs</description>
+  <name>SonarBraket</name>
+  <description>Static analysis of Amazon Braket software in Python for maintainability measurements and issue detection.</description>
+  <url>https://github.com/anadiazmunoz/SonarBraket</url>
   <properties><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding></properties>
   <dependencies>
     <dependency><groupId>org.sonarsource.sonarqube</groupId><artifactId>sonar-plugin-api</artifactId><version>8.9.0.43852</version><scope>provided</scope></dependency>
